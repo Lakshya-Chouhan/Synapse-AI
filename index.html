@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Campus Helpdesk</title>
+    <link rel="stylesheet" href="./desk.css">
+    <script type="module" src="./desk.js"></script>
+</head>
+<body>
+    <a class="skip" href="#main">Skip to workspace</a>
+    <section id="signin" class="signin" aria-labelledby="signin-title">
+        <div class="signin-story">
+            <div class="brand"><span aria-hidden="true">CH</span> Campus Helpdesk</div>
+            <div>
+                <h1 id="signin-title">Student Services Helpdesk</h1>
+                <p>Students report problems with hostels, labs, fees, exams, and campus Wi-Fi. Desk staff review AI-assisted triage suggestions, refine urgency and handoffs, and route requests to the right campus team.</p>
+                <ul class="role-highlights" aria-label="Role capabilities">
+                    <li><strong>Students:</strong> Submit issues, attach files, and track report status on your profile.</li>
+                    <li><strong>Staff:</strong> Review AI triage, track assigned work progress, and update student report status.</li>
+                </ul>
+            </div>
+            <p class="local-label">Full-stack workspace · Persistent backend database</p>
+        </div>
+        <div class="signin-panel">
+            <div class="auth-tabs" role="tablist" aria-label="Account access">
+                <button id="tab-signin" type="button" role="tab" aria-selected="true" aria-controls="signin-form" class="auth-tab">Sign in</button>
+                <button id="tab-signup" type="button" role="tab" aria-selected="false" aria-controls="signup-form" class="auth-tab">Create account</button>
+            </div>
+
+            <form id="signin-form" class="signin-form" role="tabpanel" aria-labelledby="tab-signin">
+                <h2>Choose an account</h2>
+                <label>Account
+                    <select name="account" id="account-picker" aria-describedby="signin-role-preview"></select>
+                </label>
+                <label>Gender (sets workspace theme)
+                    <select name="gender" id="signin-gender">
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Prefer not to say" selected>Prefer not to say</option>
+                    </select>
+                </label>
+                <p id="signin-role-preview" class="role-preview" aria-live="polite"></p>
+                <button class="primary" type="submit">Sign in</button>
+            </form>
+
+            <form id="signup-form" class="signin-form" role="tabpanel" aria-labelledby="tab-signup" hidden>
+                <h2>Create an account</h2>
+                <fieldset class="role-fieldset">
+                    <legend>Account role</legend>
+                    <div class="role-options">
+                        <label class="role-card">
+                            <input type="radio" name="role" value="Student" checked>
+                            <span>
+                                <strong>Student</strong>
+                                <small>Submit requests, attach files, and track report status</small>
+                            </span>
+                        </label>
+                        <label class="role-card">
+                            <input type="radio" name="role" value="Staff">
+                            <span>
+                                <strong>Staff</strong>
+                                <small>Triage requests, track work progress, and update status</small>
+                            </span>
+                        </label>
+                    </div>
+                </fieldset>
+                <label>Full name <input id="signup-name" name="name" maxlength="80" placeholder="e.g. Priya Sharma" required></label>
+                <label>Gender (sets workspace theme)
+                    <select id="signup-gender" name="gender">
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Prefer not to say" selected>Prefer not to say</option>
+                    </select>
+                </label>
+                <div id="signup-student-fields">
+                    <label>Roll number or hostel (optional)
+                        <input id="signup-hostel" name="hostelOrRoll" maxlength="80" placeholder="e.g. 23CS104 · Neelkanth Hostel">
+                    </label>
+                </div>
+                <div id="signup-staff-fields" hidden>
+                    <label>Staff team / desk role
+                        <select id="signup-team" name="team"></select>
+                    </label>
+                </div>
+                <label>Campus email (optional)
+                    <input id="signup-email" name="email" type="email" maxlength="100" placeholder="name@campus.edu">
+                </label>
+                <p id="signup-access-note" class="role-preview" aria-live="polite"></p>
+                <p id="signup-error" class="error" role="alert"></p>
+                <button class="primary" type="submit">Create account &amp; sign in</button>
+            </form>
+        </div>
+    </section>
+
+    <div id="workspace" class="shell" hidden>
+        <aside class="rail">
+            <div class="brand"><span aria-hidden="true">CH</span> Campus Helpdesk</div>
+            <nav aria-label="Workspace">
+                <button id="requests-nav" type="button" aria-current="page">Requests</button>
+                <button id="student-profile-nav" type="button" hidden>Profile &amp; report status</button>
+                <button id="assignments-nav" type="button" hidden>Saved assignments</button>
+                <button id="progress-nav" type="button" hidden>Work progress</button>
+                <button id="my-team-nav" type="button" hidden>My team queue</button>
+                <button id="intake-nav" type="button">New request</button>
+            </nav>
+            <div class="session">
+                <div>
+                    <strong id="account-name"></strong>
+                    <small id="account-role"></small>
+                    <small id="account-meta" class="session-meta"></small>
+                </div>
+                <button id="a11y-toggle" type="button" class="rail-utility" aria-pressed="false">High contrast text: Off</button>
+                <button id="signout" type="button">Sign out</button>
+            </div>
+        </aside>
+
+        <main id="main">
+            <header class="page-head">
+                <div>
+                    <h1 id="page-title">Requests</h1>
+                    <p id="page-description"></p>
+                </div>
+                <div class="head-actions">
+                    <button id="ai-toggle" type="button" class="secondary-action" hidden aria-pressed="false">AI assistant: Online</button>
+                    <button id="new-request" type="button" class="primary">New request</button>
+                </div>
+            </header>
+            <p id="notice" class="notice" role="status" aria-live="polite"></p>
+            <section id="metrics-bar" class="metrics-bar" aria-label="Response times and SLA summary" hidden></section>
+            <section id="role-panel" class="role-panel" hidden></section>
+            <section id="filters-bar" class="filters" aria-label="Filter requests">
+                <label>Search <input id="query" type="search" placeholder="Request, message or reference"></label>
+                <label>Status <select id="status-filter"></select></label>
+                <label id="priority-field">Priority <select id="priority-filter"></select></label>
+                <label id="team-field" hidden>Receiving team <select id="team-filter"></select></label>
+            </section>
+            <div id="desk-grid" class="desk-grid">
+                <section class="requests" aria-label="Requests">
+                    <p id="request-count" class="count"></p>
+                    <div id="request-list" class="request-list"></div>
+                </section>
+                <article id="ticket" class="ticket" aria-label="Selected request"></article>
+            </div>
+        </main>
+    </div>
+
+    <dialog id="intake" aria-labelledby="intake-title">
+        <form id="intake-form">
+            <div class="dialog-head">
+                <h2 id="intake-title">New request</h2>
+                <button type="button" id="close-intake" aria-label="Close new request">×</button>
+            </div>
+            <label id="reporter-field">Student name <input name="reporter" maxlength="80"></label>
+            <label>Subject <input name="subject" maxlength="100" placeholder="e.g. Wi-Fi down in room 217" required></label>
+            <label>Where did this happen? <input name="location" maxlength="120" placeholder="Building or room, if applicable"></label>
+            <label>What happened? <textarea name="message" rows="5" maxlength="2400" placeholder="Describe the problem, when it started, and any urgency or impact." required></textarea></label>
+            <label>Attachments (optional, up to 3 files, max 500 KB each)
+                <input id="intake-attachments" name="attachments" type="file" multiple accept="image/*,.pdf,.txt,.log,.csv,.doc,.docx">
+            </label>
+            <div id="intake-file-list" class="file-chip-list"></div>
+            <p id="intake-error" class="error" role="alert"></p>
+            <div class="button-row"><button class="primary" id="submit-intake" type="submit">Submit request</button></div>
+        </form>
+    </dialog>
+    <noscript>This local workspace needs JavaScript.</noscript>
+</body>
+</html>

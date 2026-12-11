@@ -1,0 +1,282 @@
+[
+  {
+    "id": "M01",
+    "sender": "Aman Verma",
+    "role": "Student",
+    "receivedAt": "2027-01-12T07:49+05:30",
+    "text": "wifi is down on the second floor of Neelkanth hostel, room 217. It connects then says no internet. Started at 7:40."
+  },
+  {
+    "id": "M02",
+    "sender": "Sara Khan",
+    "role": "Student",
+    "receivedAt": "2027-01-12T07:54+05:30",
+    "text": "The wifi in room 217 at Neelkanth hostel is down. Second floor, since around 7:40. Mobile data works."
+  },
+  {
+    "id": "M03",
+    "sender": "Yash Soni",
+    "role": "Student",
+    "receivedAt": "2027-01-12T08:00+05:30",
+    "text": "Neelkanth hostel room 217 ka wifi 7:40 se nahi chal raha. Second floor pe connected dikha raha hai bas."
+  },
+  {
+    "id": "M04",
+    "sender": "Ritika Jain",
+    "role": "Student",
+    "receivedAt": "2027-01-12T08:07+05:30",
+    "text": "not urgent, I logged into wifi fine but need to change which phone receives the verification code. Where is that setting?"
+  },
+  {
+    "id": "M05",
+    "sender": "Tanmay Dube",
+    "role": "Student",
+    "receivedAt": "2027-01-12T08:15+05:30",
+    "text": "lab fire alarm kept going in C204 and I can smell something burnt. We stepped out, please send someone to check now."
+  },
+  {
+    "id": "M06",
+    "sender": "Mahi Patel",
+    "role": "Student",
+    "receivedAt": "2027-01-12T08:24+05:30",
+    "text": "Fees portal pe receipt download ka button gayab hai. Wednesday ko jo library ke liye print nikalna tha woh nahi mil raha."
+  },
+  {
+    "id": "M07",
+    "sender": "Nirmal Joshi",
+    "role": "Staff",
+    "receivedAt": "2027-01-12T08:34+05:30",
+    "text": "hostel urgent care form is missing from the shared folder. I'm updating the noticeboard next week. Could you send the current PDF?"
+  },
+  {
+    "id": "M08",
+    "sender": "Himanshi Rao",
+    "role": "Student",
+    "receivedAt": "2027-01-12T08:45+05:30",
+    "text": "  wIfI won't let me join from the common room by the canteen. The page opens and then closes.  "
+  },
+  {
+    "id": "M09",
+    "sender": "Farhan Sheikh",
+    "role": "Student",
+    "receivedAt": "2027-01-12T08:57+05:30",
+    "text": "exam tomorrow at 9 and my hall ticket is missing from the portal. Exam cell has my fee receipt and roll number."
+  },
+  {
+    "id": "M10",
+    "sender": "Leena Shah",
+    "role": "Student",
+    "receivedAt": "2027-01-12T09:01+05:30",
+    "text": "id card printer at student office desk 2 ran out of blue ribbon. I left my print request on the counter at 10:20."
+  },
+  {
+    "id": "M11",
+    "sender": "Anil Parmar",
+    "role": "Staff",
+    "receivedAt": "2027-01-12T09:06+05:30",
+    "text": "id card printer at desk 2 needs a blue ribbon. Same issue reported at 10:20 today. Desk 1 is still working."
+  },
+  {
+    "id": "M12",
+    "sender": "Ojas Mehta",
+    "role": "Student",
+    "receivedAt": "2027-01-12T09:12+05:30",
+    "text": "student office desk 2 ka id card printer blue ribbon ke bina ruk gaya, 10:20 wala issue hai. Meri slip counter par hai."
+  },
+  {
+    "id": "M13",
+    "sender": "Pallavi Sethi",
+    "role": "Student",
+    "receivedAt": "2027-01-12T09:19+05:30",
+    "text": "mess says my name is still on the old lunch list. I shifted to the evening batch last Monday; can I pick up dinner instead?"
+  },
+  {
+    "id": "M14",
+    "sender": "Prakash Tiwari",
+    "role": "Staff",
+    "receivedAt": "2027-01-12T09:27+05:30",
+    "text": "lab access for room C105 still shows the previous batch. Please share the list I should use for Thursday's practical."
+  },
+  {
+    "id": "M15",
+    "sender": "Lavanya Patil",
+    "role": "Student",
+    "receivedAt": "2027-01-12T09:36+05:30",
+    "text": "My scholarship fee receipt lists the right amount but my father's name has a typo. Can the accounts office issue it again?"
+  },
+  {
+    "id": "M16",
+    "sender": "Raghav Dubey",
+    "role": "Student",
+    "receivedAt": "2027-01-12T09:46+05:30",
+    "text": "exam room on the timetable is A302 but the class notice says A305. This is for the paper on Friday, can someone confirm?"
+  },
+  {
+    "id": "M17",
+    "sender": "Isha Rathore",
+    "role": "Student",
+    "receivedAt": "2027-01-12T09:57+05:30",
+    "text": "mess ka paani peene ke baad abhi do log ko vomiting ho rahi hai. Warden ko call kiya, pickup nahi hua."
+  },
+  {
+    "id": "M18",
+    "sender": "Kabir Joshi",
+    "role": "Student",
+    "receivedAt": "2027-01-12T10:09+05:30",
+    "text": "hostel cupboard key no longer turns in 318. I have everything I need for tonight, can maintenance look tomorrow?"
+  },
+  {
+    "id": "M19",
+    "sender": "Neha Gaur",
+    "role": "Staff",
+    "receivedAt": "2027-01-12T10:13+05:30",
+    "text": "wifi guest passes for the visiting sports coaches expire after an hour. They need them again on Friday morning."
+  },
+  {
+    "id": "M20",
+    "sender": "Arnav Chouhan",
+    "role": "Student",
+    "receivedAt": "2027-01-12T10:18+05:30",
+    "text": "The accounts counter said the bank transfer should reflect by Wednesday. Can I bring the transfer receipt in the meantime?"
+  },
+  {
+    "id": "M21",
+    "sender": "Sonal Desai",
+    "role": "Staff",
+    "receivedAt": "2027-01-12T10:24+05:30",
+    "text": "Can we borrow two chairs from the seminar room for the alumni desk on Saturday? Let me know who has the key."
+  },
+  {
+    "id": "M22",
+    "sender": "Devika Mishra",
+    "role": "Student",
+    "receivedAt": "2027-01-12T10:31+05:30",
+    "text": "exam timetable me material science ka paper do baar dikh raha hai. Friday wala sahi hai ya Sunday wala?"
+  },
+  {
+    "id": "M23",
+    "sender": "Kunal Patidar",
+    "role": "Student",
+    "receivedAt": "2027-01-12T10:39+05:30",
+    "text": "id card photo turned out dark. I'll be near the office after lunch if they need me to sit for it again."
+  },
+  {
+    "id": "M24",
+    "sender": "Rehan Syed",
+    "role": "Student",
+    "receivedAt": "2027-01-12T10:48+05:30",
+    "text": "lab C109 has three mice on the inventory list but computer 14 is missing one. I used the spare today."
+  },
+  {
+    "id": "M25",
+    "sender": "Vaishnavi Solanki",
+    "role": "Student",
+    "receivedAt": "2027-01-12T10:58+05:30",
+    "text": "hostel laundry slot sheet on the door still has last month's names. Is the paper sheet the one we should use?"
+  },
+  {
+    "id": "M26",
+    "sender": "Sahil Bansal",
+    "role": "Student",
+    "receivedAt": "2027-01-12T11:09+05:30",
+    "text": "My fee receipt has two instalments combined. My dad needs a separate entry for the second one for his employer."
+  },
+  {
+    "id": "M27",
+    "sender": "Jyoti Kulkarni",
+    "role": "Staff",
+    "receivedAt": "2027-01-12T11:21+05:30",
+    "text": "The sparking socket in electronics lab C207 is smoking now. Students are outside the room and I've called security."
+  },
+  {
+    "id": "M28",
+    "sender": "Prajwal Verma",
+    "role": "Student",
+    "receivedAt": "2027-01-12T11:25+05:30",
+    "text": "The guest wifi login stopped accepting my faculty sponsor's email. I can use the library desktops today."
+  },
+  {
+    "id": "M29",
+    "sender": "Aditi Sengar",
+    "role": "Student",
+    "receivedAt": "2027-01-12T11:30+05:30",
+    "text": "lab access ka card Friday ko submit kiya tha. Monday ke practical se pehle mil sakta hai kya?"
+  },
+  {
+    "id": "M30",
+    "sender": "Kritika Maru",
+    "role": "Student",
+    "receivedAt": "2027-01-12T11:36+05:30",
+    "text": "student office says my bus pass is printed. Do they give those out during the 1 to 2 break?"
+  },
+  {
+    "id": "M31",
+    "sender": "Sachin Pawar",
+    "role": "Staff",
+    "receivedAt": "2027-01-12T11:43+05:30",
+    "text": "Exam room B114 has 34 seats and the list has 36 students on it for next week. Can exam cell move two to the next room?"
+  },
+  {
+    "id": "M32",
+    "sender": "Naina Arora",
+    "role": "Student",
+    "receivedAt": "2027-01-12T11:51+05:30",
+    "text": "mess menu board says poha on Saturdays but we have had upma the last two weeks. Where do they put the current menu?"
+  },
+  {
+    "id": "M33",
+    "sender": "Samar Jain",
+    "role": "Student",
+    "receivedAt": "2027-01-12T12:00+05:30",
+    "text": "The society notice has last year's room number. Could the student office tell me where to drop off the forms?"
+  },
+  {
+    "id": "M34",
+    "sender": "Hiral Barve",
+    "role": "Student",
+    "receivedAt": "2027-01-12T12:10+05:30",
+    "text": "hostel ground floor ka water cooler ab thanda nahi kar raha. Paani aa raha hai, bas service karwa do jab ho sake."
+  },
+  {
+    "id": "M35",
+    "sender": "Aakash Sahu",
+    "role": "Student",
+    "receivedAt": "2027-01-12T12:21+05:30",
+    "text": "fee receipt for the December transport payment says route 7. I actually take route 4, the one from Rajendra Nagar."
+  },
+  {
+    "id": "M36",
+    "sender": "Rupali Soni",
+    "role": "Staff",
+    "receivedAt": "2027-01-12T12:33+05:30",
+    "text": "Someone is trapped in the hostel lift between ground and first floor right now. We can hear him. Security has been called."
+  },
+  {
+    "id": "M37",
+    "sender": "Yuvraj Dangi",
+    "role": "Student",
+    "receivedAt": "2027-01-12T12:37+05:30",
+    "text": "Can we get the lab PC with the large screen again on Friday? Our diagrams don't fit on the smaller workstation."
+  },
+  {
+    "id": "M38",
+    "sender": "Palak Gupta",
+    "role": "Student",
+    "receivedAt": "2027-01-12T12:42+05:30",
+    "text": "id card ke naam me Gupta ki spelling galat hai. Replacement ke liye purana card bhi jama karna padega kya?"
+  },
+  {
+    "id": "M39",
+    "sender": "Vikas Jadhav",
+    "role": "Staff",
+    "receivedAt": "2027-01-12T12:48+05:30",
+    "text": "One courier for the cultural committee went to the central office. Please tell me if the driver can use the side gate next week."
+  },
+  {
+    "id": "M40",
+    "sender": "Mehul Mahajan",
+    "role": "Student",
+    "receivedAt": "2027-01-12T12:55+05:30",
+    "text": "wifi is fine after I forget the network and sign in. The laptop asks again every morning though, is that expected?"
+  }
+]

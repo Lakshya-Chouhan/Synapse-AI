@@ -1,0 +1,29 @@
+{
+  "customAccounts": [],
+  "submissions": [],
+  "reviews": {
+    "M01": {
+      "category": "network",
+      "priority": "high",
+      "team": "network",
+      "status": "assigned",
+      "nextAction": "Inspect Wi-Fi AP & uplink at Neelkanth hostel, room 217; verify DHCP/internet routing.",
+      "handoff": "Check access point status, PoE switch uplink, and DHCP lease pool at Neelkanth hostel, room 217 (at 7:40). Students report devices connect to Wi-Fi with no internet. Note: 2 related report(s) on file (M02, M03).",
+      "triageSource": "ai-corrected",
+      "corrections": [
+        "Priority"
+      ],
+      "assignedBy": "Meghna Rao",
+      "assignedAt": "2026-12-11T10:34:27.107Z",
+      "resolvedAt": "",
+      "updatedAt": "2026-12-11T10:34:27.107Z",
+      "statusHistory": [
+        {
+          "status": "assigned",
+          "by": "Meghna Rao",
+          "at": "2026-12-11T10:34:27.107Z"
+        }
+      ]
+    }
+  }
+}
